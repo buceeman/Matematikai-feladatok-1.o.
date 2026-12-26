@@ -1,4 +1,5 @@
 <img width="1920" height="929" alt="MatekAppok-—-A-Szupertitkos-Matek-Főhadiszállás-12-26-2026_02_39_PM" src="https://github.com/user-attachments/assets/f168f006-78eb-40b2-9c92-43ab54c8f402" />
+
 # 🚀 Szupertitkos Matek Főhadiszállás!
 
 Interaktív, játékos magyar nyelvű matematika-gyakorló webalkalmazás gyerekeknek, amely 11 minijátékon keresztül fejleszti a számérzéket, a logikát és az alapműveleteket[cite: 1].
