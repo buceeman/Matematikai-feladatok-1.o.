@@ -2,16 +2,16 @@
 
 # 🚀 Szupertitkos Matek Főhadiszállás!
 
-Interaktív, játékos magyar nyelvű matematika-gyakorló webalkalmazás gyerekeknek, amely 11 minijátékon keresztül fejleszti a számérzéket, a logikát és az alapműveleteket[cite: 1].
+Interaktív, játékos magyar nyelvű matematika-gyakorló webalkalmazás gyerekeknek, amely 11 minijátékon keresztül fejleszti a számérzéket, a logikát és az alapműveleteket.
 
-> **Figyelem:** mellékhatásként kacagás és véletlen matekzseniség léphet fel![cite: 1]
+> **Figyelem:** mellékhatásként kacagás és véletlen matekzseniség léphet fel!
 
 ## ✨ Főbb jellemzők
 
-* **Főhadiszállás-nézet:** átlátható, kártyás menürendszer szintjelzéssel és gyors indítógombokkal[cite: 1].
-* **11 tematikus minijáték:** külön karakterekkel, rövid mottókkal és célzott készségfókusszal[cite: 1].
-* **Állapotsor és visszajelzés:** fejlécbeli státuszjelzők (pl. talált/megoldott elemek, pontok/csillagok, hang/beállítások), valamint lábléci poénok és gyors műveletek („Még egy kör”, „Válassz feladatot”)[cite: 1].
-* **Gyerekbarát vizuális világ:** pasztell ég- és rét-háttér, színes CTA-gombok, nagy kontrasztú kártyák[cite: 1].
+* **Főhadiszállás-nézet:** átlátható, kártyás menürendszer szintjelzéssel és gyors indítógombokkal.
+* **11 tematikus minijáték:** külön karakterekkel, rövid mottókkal és célzott készségfókusszal.
+* **Állapotsor és visszajelzés:** fejlécbeli státuszjelzők (pl. talált/megoldott elemek, pontok/csillagok, hang/beállítások), valamint lábléci poénok és gyors műveletek („Még egy kör”, „Válassz feladatot”).
+* **Gyerekbarát vizuális világ:** pasztell ég- és rét-háttér, színes CTA-gombok, nagy kontrasztú kártyák.
 
 ## 🎮 Játékok
 
@@ -27,17 +27,5 @@ Interaktív, játékos magyar nyelvű matematika-gyakorló webalkalmazás gyerek
 | 8 | **Béka Ugrás** | Ugrásokkal történő számolás és műveletgyakorlás | Ugorjunk a Tavon! |
 | 9 | **Óra Manó** | Időleolvasás és órás feladványok | Tik Tak Indulás! |
 | 10 | **Tükör Varázs** | Szimmetria és tükrözés / mintafelismerés | Varázsoljunk Tükröt! |
-| 11 | **Duplázó & Felező** | Duplázás és felezés gépies gyakorlása | Induljon a Gép! |
+| 11 | **Duplázó & Felező** | Duplázás és felezés gépies gyakorlása | Induljon a Gép! 
 
-*(A képernyőmentés alacsony felbontása miatt a kártyák apróbb címkéi és pontos pontszám-szabályai a forráskódból pontosítandók[cite: 1].)*
-
-## 📁 Ajánlott projektstruktúra
-
-```text
-.
-├── index.html            # Főhadiszállás (kártyarács, fejléc, lábléc)
-├── styles/               # Reszponzív és tematikus CSS
-├── js/
-│   ├── app.js            # Navigáció, állapotkezelés, mentés
-│   └── games/            # Külön modulok a 11 minijátékhoz
-└── assets/               # Karakterillusztrációk, ikonok, hangeffektek
